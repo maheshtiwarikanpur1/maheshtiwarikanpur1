@@ -1,1 +1,4 @@
-<img src="./Pic.jpeg" width="300" alt="Azure DevOps Portfolio"/>
+
+<div align="center">
+  <img src="./mahesh-profile-banner.webp.png" width="100%" alt="Mahesh Tiwari Azure DevOps Portfolio"/>
+</div>
