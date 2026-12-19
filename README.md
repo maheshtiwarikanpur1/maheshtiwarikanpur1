@@ -5,15 +5,6 @@
 
 </div>
 
-<table>
-<tr>
-<td width="32%" align="center" valign="middle">
-
-<img src="./Pic.jpeg" width="230" alt="Mahesh Tiwari"/>
-
-</td>
-<td width="68%" valign="middle">
-
 # 👋 Hi, I'm Mahesh Tiwari
 
 ### Senior Azure DevOps Engineer | Azure | Terraform | DevSecOps
@@ -26,10 +17,6 @@
 - 🔐 DevSecOps, Security Scanning & Compliance
 - 🐳 Docker & Kubernetes
 - 📈 Monitoring, Automation & Troubleshooting
-
-</td>
-</tr>
-</table>
 
 ---
 
