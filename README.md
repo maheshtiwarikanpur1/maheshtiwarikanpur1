@@ -1,89 +1,50 @@
 
 <div align="center">
-  <img src="./Pic.jpeg" width="180" alt="Mahesh Tiwari"/>
 
-<h2>Mahesh Tiwari</h2>
-<p><b>Senior Azure DevOps Engineer | Azure | Terraform | DevSecOps</b></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0078D4,100:00D4FF&height=220&section=header&text=MAHESH%20TIWARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Senior%20Azure%20DevOps%20Engineer&descAlignY=60&descSize=20" width="100%"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=Azure+Cloud+%7C+DevOps+%7C+DevSecOps;Terraform+%7C+CI%2FCD+%7C+Automation;Infrastructure+as+Code;Secure+and+Scalable+Cloud+Solutions"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/IT_Experience-9%2B_Years-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Azure_DevOps-5%2B_Years-00D4FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cloud-Microsoft_Azure-8A2BE2?style=for-the-badge"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:0078FF&height=200&section=header&text=MAHESH%20TIWARI&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Azure%20DevOps%20Engineer&descAlignY=60&descSize=20"/>
 
 </div>
 
----
+<table>
+<tr>
+<td width="32%" align="center" valign="middle">
 
-<h2 align="center">👨‍💻 ABOUT ME</h2>
+<img src="./Pic.jpeg" width="230" alt="Mahesh Tiwari"/>
 
-I'm a Senior Azure DevOps Engineer with 9+ years of IT experience and hands-on expertise in Microsoft Azure and DevOps.
+</td>
+<td width="68%" valign="middle">
 
-I specialize in cloud infrastructure automation, CI/CD pipelines, Infrastructure as Code, and DevSecOps practices.
+# 👋 Hi, I'm Mahesh Tiwari
 
-- ☁️ Microsoft Azure Cloud
-- ⚙️ Azure DevOps & CI/CD
-- 🏗️ Terraform & Infrastructure as Code
-- 🔐 DevSecOps & Cloud Security
+### Senior Azure DevOps Engineer | Azure | Terraform | DevSecOps
+
+🚀 DevOps Engineer with 9+ years of IT experience and 5+ years of hands-on experience in Azure Cloud and DevOps.
+
+- ☁️ Azure Cloud Infrastructure & Landing Zones
+- ⚙️ CI/CD Pipeline Automation using Azure DevOps
+- 🏗️ Infrastructure as Code using Terraform
+- 🔐 DevSecOps, Security Scanning & Compliance
 - 🐳 Docker & Kubernetes
-- 🚀 Automation & Infrastructure Deployment
+- 📈 Monitoring, Automation & Troubleshooting
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2 align="center">🛠️ TECH STACK</h2>
-
 <div align="center">
 
-### ☁️ CLOUD & DEVOPS
+## ⚡ TECH STACK
 
-<img src="https://skillicons.dev/icons?i=azure,azuredevops,github&theme=dark"/>
-
-### 🏗️ INFRASTRUCTURE AS CODE
-
-<img src="https://skillicons.dev/icons?i=terraform,bash,powershell&theme=dark"/>
-
-### 🐳 CONTAINERS
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark"/>
-
-### 🔐 DEVSECOPS
-
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
-<img src="https://img.shields.io/badge/Checkov-6C48C5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/tfsec-00A98F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Azure_Key_Vault-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-
-</div>
-
----
-
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=maheshtiwarikanpur1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8A2BE2"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshtiwarikanpur1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF"/>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=maheshtiwarikanpur1&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=8A2BE2"/>
-
-</div>
-
----
-
-<h2 align="center">🌐 CONNECT WITH ME</h2>
-
-<div align="center">
-
-<a href="https://github.com/maheshtiwarikanpur1">
-<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/Key_Vault-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
 </div>
 
@@ -91,8 +52,51 @@ I specialize in cloud infrastructure automation, CI/CD pipelines, Infrastructure
 
 <div align="center">
 
-<h3>💙 AUTOMATE • SECURE • SCALE • OPTIMIZE</h3>
+## 🛠️ DEVOPS & DEVSECOPS TOOLS
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0078D4,100:020024&height=120&section=footer" width="100%"/>
+| Category | Technologies |
+|---|---|
+| Cloud | Microsoft Azure |
+| CI/CD | Azure DevOps Pipelines, GitHub |
+| IaC | Terraform |
+| Containers | Docker, Kubernetes, AKS |
+| Security | SonarQube, Checkov, tfsec, TFLint |
+| Azure Security | Key Vault, NSG, Azure Firewall, WAF |
+| Monitoring | Azure Monitor, Log Analytics |
+| Version Control | Git, GitHub |
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GITHUB STATISTICS
+
+<img src="https://github-readme-stats.vercel.app/api?username=maheshtiwarikanpur1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshtiwarikanpur1&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=maheshtiwarikanpur1&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🎯 MY CAREER FOCUS
+
+☁️ Azure Cloud | 🚀 DevOps Automation | 🔐 DevSecOps | 🏗️ Terraform | ⚙️ CI/CD
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Automating+Cloud+Infrastructure;Building+Secure+CI%2FCD+Pipelines;Infrastructure+as+Code+with+Terraform;Continuous+Learning+and+Growing"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078FF,100:0B1020&height=100&section=footer"/>
 
 </div>
