@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="./Pic.jpeg" width="180" alt="Mahesh Tiwari"/>
+
+<h2>Mahesh Tiwari</h2>
+<p><b>Senior Azure DevOps Engineer | Azure | Terraform | DevSecOps</b></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0078D4,100:00D4FF&height=220&section=header&text=MAHESH%20TIWARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Senior%20Azure%20DevOps%20Engineer&descAlignY=60&descSize=20" width="100%"/>
 
